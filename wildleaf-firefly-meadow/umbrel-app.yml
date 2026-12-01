@@ -1,0 +1,20 @@
+manifestVersion: 1
+id: wildleaf-firefly-meadow
+category: games
+name: Firefly Meadow
+version: "0.0.5"
+tagline: A night meadow with fireflies
+description: >-
+  Firefly Meadow is a small browser game: a night landscape with fireflies.
+  It runs entirely in the browser, with no backend.
+developer: WildLeaf Garden
+website: https://github.com/WildLeafGarden/firefly-meadow-3
+repo: https://github.com/WildLeafGarden/firefly-meadow-3
+support: https://github.com/WildLeafGarden/firefly-meadow-3/issues
+port: 8734
+gallery: []
+path: ""
+dependencies: []
+releaseNotes: The app image is now built and smoke-tested in CI before release.
+submitter: WildLeaf Garden
+submission: https://github.com/WildLeafGarden/firefly-meadow-3
