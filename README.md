@@ -1,21 +1,15 @@
-# WildLeaf Garden: Umbrel community app store
+# WildLeaf Garden app store
 
-Apps from WildLeaf Garden for [umbrelOS](https://umbrel.com).
+A community app store for Umbrel. It holds Firefly Meadow, a night meadow with fireflies. The app runs the image `ghcr.io/wildleafgarden/firefly-meadow-3`, which can be pulled anonymously.
 
-## Add the store
+Store address: `https://github.com/WildLeafGarden/umbrel-app-store`
 
-On your Umbrel: **App Store → ⋯ → Community App Stores**, paste
+## Add the store and install Firefly Meadow
 
-```
-https://github.com/WildLeafGarden/umbrel-app-store
-```
+1. On the Umbrel open App Store → ⋯ → Community App Stores and paste `https://github.com/WildLeafGarden/umbrel-app-store`.
+2. Open the store "WildLeaf Garden".
+3. Open Firefly Meadow and press Install.
 
-and click **Add**. The apps then show under "WildLeaf Garden".
+## Update to a new version
 
-## Apps
-
-| App | Source |
-| --- | --- |
-| `wildleaf-firefly-meadow` | [WildLeafGarden/firefly-meadow-3](https://github.com/WildLeafGarden/firefly-meadow-3) (`umbrel/`) |
-
-The app folders are copied from each app's source repository; change them there, not here.
+One step: press Update on Firefly Meadow when a new version shows (or restart the app). It pulls the new `latest` image.
